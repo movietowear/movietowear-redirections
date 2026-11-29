@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# movietowear.es -> version espagnole de movietowear.com
+RewriteCond %{HTTP_HOST} ^(www\.)?movietowear\.es$ [NC]
+RewriteRule ^ https://www.movietowear.com/es [R=301,L]
+
+# movietowear.de, .it, .eu, .co.uk -> version anglaise de movietowear.com
+RewriteRule ^ https://www.movietowear.com/en [R=301,L]
